@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "metadata": {
+    "name": "python-source-plugin-smoke",
+    "description": "Local source-load: manifest plugin entry points at a directory containing plugin.toml. Resolver dispatches to the SourcePythonFactory which spawns the Python runner from this directory."
+  },
+  "plugins": [
+    "."
+  ],
+  "nodes": [
+    {
+      "id": "echo",
+      "node_type": "EchoPythonNode",
+      "params": {}
+    }
+  ],
+  "connections": []
+}
